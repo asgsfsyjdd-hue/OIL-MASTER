@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ollie & Oak | Hair & Beard Oils</title>
+  <meta name="description" content="Shop hair and beard oils. Nourish, hydrate, and add shine with natural blends." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header-row">
+      <div class="brand" aria-label="Ollie & Oak">
+        <span class="brand-mark" aria-hidden="true">🫒</span>
+        <span class="brand-name">Ollie & Oak</span>
+      </div>
+
+      <nav class="nav" aria-label="Primary">
+        <a href="#products">Products</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="cartBtn" type="button" aria-haspopup="dialog" aria-controls="cartDrawer">
+          <span aria-hidden="true">🛒</span>
+          <span class="sr-only">Open cart</span>
+        </button>
+        <div class="cart-badge" id="cartCount" aria-label="Items in cart">0</div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="page">
+    <section class="hero" aria-label="Hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="pill">Natural oils • Fast-absorbing • Shine without grease</div>
+          <h1>Hair & beard oils that feel like comfort.</h1>
+          <p class="lead">Nourish dry hair, soften your beard, and tame frizz with lightweight botanical blends—made for everyday use.</p>
+
+          <div class="hero-cta">
+            <a class="btn primary" href="#products">Shop oils</a>
+            <a class="btn" href="#faq">How to use</a>
+          </div>
+
+          <ul class="trust" aria-label="Highlights">
+            <li>✓ Hydrates & smooths</li>
+            <li>✓ Non-greasy finish</li>
+            <li>✓ Great for all hair types</li>
+          </ul>
+        </div>
+
+        <div class="hero-card" role="img" aria-label="Assorted bottles of hair and beard oil">
+          <div class="bottle bottle-1" aria-hidden="true"></div>
+          <div class="bottle bottle-2" aria-hidden="true"></div>
+          <div class="bottle bottle-3" aria-hidden="true"></div>
+          <div class="hero-card-content">
+            <div class="hero-card-title">Best-sellers</div>
+            <div class="hero-card-sub">Citrus • Cedar • Vanilla</div>
+            <div class="hero-card-cta">
+              <a class="btn small" href="#products" data-scroll>View collection</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="products" class="section" aria-label="Products">
+      <div class="container">
+        <div class="section-head">
+          <h2>Shop by benefit</h2>
+          <p>Pick your blend. Add to cart. Checkout later—this demo site shows interactivity.</p>
+        </div>
+
+        <div class="product-filters" role="group" aria-label="Filter products">
+          <button class="filter-btn is-active" type="button" data-filter="all">All</button>
+          <button class="filter-btn" type="button" data-filter="hair">Hair Oil</button>
+          <button class="filter-btn" type="button" data-filter="beard">Beard Oil</button>
+          <button class="filter-btn" type="button" data-filter="groomage">Groomage</button>
+        </div>
+
+        <div class="products" id="productGrid"></div>
+
+        <template id="productTemplate">
+          <article class="product-card">
+            <div class="product-media" aria-hidden="true">
+              <div class="product-image" data-img></div>
+              <div class="product-tag" data-tag></div>
+            </div>
+
+            <div class="product-body">
+              <h3 class="product-title" data-title></h3>
+              <p class="product-desc" data-desc></p>
+
+              <div class="product-meta">
+                <div class="product-size" data-size></div>
+                <div class="product-price" data-price></div>
+              </div>
+
+              <div class="product-actions">
+                <div class="qty">
+                  <button class="qty-btn" type="button" data-qty-minus aria-label="Decrease quantity">−</button>
+                  <span class="qty-value" data-qty-value>1</span>
+                  <button class="qty-btn" type="button" data-qty-plus aria-label="Increase quantity">+</button>
+                </div>
+                <button class="btn add" type="button" data-add> Add to cart </button>
+              </div>
+
+              <div class="product-notes">Scent: <span data-scent></span></div>
+            </div>
+          </article>
+        </template>
+      </div>
+    </section>
+
+    <section id="reviews" class="section alt" aria-label="Reviews">
+      <div class="container">
+        <div class="section-head">
+          <h2>Real routines, real shine</h2>
+          <p>What customers say after switching to Ollie & Oak.</p>
+        </div>
+
+        <div class="review-grid">
+          <article class="review-card">
+            <div class="stars" aria-hidden="true">★★★★★</div>
+            <p>“My beard feels soft without looking oily. The cedar scent is perfect.”</p>
+            <footer>— Marcus</footer>
+          </article>
+          <article class="review-card">
+            <div class="stars" aria-hidden="true">★★★★★</div>
+            <p>“I use it on my ends and it tames frizz instantly. Love the citrus blend.”</p>
+            <footer>— Lina</footer>
+          </article>
+          <article class="review-card">
+            <div class="stars" aria-hidden="true">★★★★★</div>
+            <p>“Lightweight and fast absorbing. My hair looks healthier after a week.”</p>
+            <footer>— Theo</footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section" aria-label="FAQ">
+      <div class="container">
+        <div class="section-head">
+          <h2>FAQ</h2>
+          <p>Quick answers for hair, beard, and everyday grooming.</p>
+        </div>
+
+        <div class="faq" role="list">
+          <details class="faq-item" open>
+            <summary>How do I use hair oil?</summary>
+            <p>Apply 1–3 drops to damp or dry ends and lightly massage. Add more only if needed.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How do I use beard oil?</summary>
+            <p>Massage 2–4 drops into the beard and skin. Style with a comb for an even finish.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Will it make my hair greasy?</summary>
+            <p>No—our formulas are designed to absorb quickly. Start with a small amount and build up gradually.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Is it safe for daily use?</summary>
+            <p>Yes for most routines. If you have sensitive skin, patch test first.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section alt" aria-label="Contact">
+      <div class="container contact-grid">
+        <div>
+          <h2>Questions?</h2>
+          <p>Send a message and we’ll help you pick the right blend.</p>
+          <div class="contact-info" aria-label="Contact info">
+            <div><span aria-hidden="true">📩</span> hello@ollieandoak.example</div>
+            <div><span aria-hidden="true">📞</span> +1 (555) 013-2048</div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <label>
+            <span>Name</span>
+            <input name="name" type="text" autocomplete="name" required />
+          </label>
+          <label>
+            <span>Email</span>
+            <input name="email" type="email" autocomplete="email" required />
+          </label>
+          <label>
+            <span>Message</span>
+            <textarea name="message" rows="5" required>Hi! I’d like help choosing an oil…</textarea>
+          </label>
+          <button class="btn primary" type="submit">Send message</button>
+          <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-row">
+      <div class="footer-brand">
+        <span aria-hidden="true">🫒</span>
+        <span>© <span id="year"></span> Ollie & Oak. All rights reserved.</span>
+      </div>
+      <div class="footer-links">
+        <a href="#products">Shop</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart drawer -->
+  <div class="drawer-overlay" id="drawerOverlay" hidden></div>
+  <aside class="drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle" hidden>
+    <div class="drawer-head">
+      <h3 id="cartTitle">Your cart</h3>
+      <button class="icon-btn" id="closeDrawer" type="button" aria-label="Close cart">✕</button>
+    </div>
+
+    <div class="drawer-body">
+      <div class="empty" id="cartEmpty">Your cart is empty. Add some oils to get started.</div>
+      <div class="cart-items" id="cartItems" aria-live="polite"></div>
+    </div>
+
+    <div class="drawer-foot">
+      <div class="cart-total">
+        <span>Subtotal</span>
+        <strong id="cartSubtotal">$0.00</strong>
+      </div>
+      <div class="drawer-actions">
+        <button class="btn" type="button" id="clearCart">Clear</button>
+        <button class="btn primary" type="button" id="checkoutBtn">Checkout</button>
+      </div>
+      <p class="fineprint">Demo checkout—no payment is processed.</p>
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
